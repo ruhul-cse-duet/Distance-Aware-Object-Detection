@@ -44,7 +44,7 @@ A real-time Flask-based web application that combines **YOLOv8 object detection*
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone (https://github.com/ruhul-cse-duet/Distance-Aware-Object-Detection.git)
 cd Distance_aware_detection_flask
 ```
 
