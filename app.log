@@ -1,0 +1,24 @@
+2025-12-25 15:35:31,915 - __main__ - INFO - ============================================================
+2025-12-25 15:35:31,916 - __main__ - INFO - Distance-Aware Object Detection System Starting...
+2025-12-25 15:35:31,916 - __main__ - INFO - ============================================================
+2025-12-25 15:35:31,916 - __main__ - INFO - Initializing YOLO detector...
+2025-12-25 15:35:32,083 - __main__ - INFO - Initializing Depth Estimator...
+2025-12-25 15:35:32,095 - dinov2 - INFO - using MLP layer as FFN
+2025-12-25 15:35:33,699 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/depth-anything/Depth-Anything-V2-Small/resolve/main/depth_anything_v2_vits.pth "HTTP/1.1 302 Found"
+2025-12-25 15:35:34,287 - __main__ - INFO - Attempting to open camera 0...
+2025-12-25 15:35:36,260 - __main__ - INFO - ============================================================
+2025-12-25 15:35:36,261 - __main__ - INFO - System initialized successfully!
+2025-12-25 15:35:36,261 - __main__ - INFO - Server running on http://0.0.0.0:5000
+2025-12-25 15:35:36,262 - __main__ - INFO - Health check: http://0.0.0.0:5000/health
+2025-12-25 15:35:36,262 - __main__ - INFO - ============================================================
+2025-12-25 15:35:37,145 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.169:5000
+2025-12-25 15:35:37,146 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-25 15:35:45,135 - werkzeug - INFO - 127.0.0.1 - - [25/Dec/2025 15:35:45] "GET / HTTP/1.1" 200 -
+2025-12-25 15:35:45,484 - werkzeug - INFO - 127.0.0.1 - - [25/Dec/2025 15:35:45] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-25 15:35:50,046 - werkzeug - INFO - 127.0.0.1 - - [25/Dec/2025 15:35:50] "GET /video HTTP/1.1" 200 -
+2025-12-25 15:35:50,205 - werkzeug - INFO - 127.0.0.1 - - [25/Dec/2025 15:35:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-25 15:36:39,754 - __main__ - INFO - Camera released
+2025-12-25 15:36:39,754 - __main__ - INFO - Application stopped

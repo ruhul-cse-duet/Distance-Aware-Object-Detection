@@ -1,0 +1,73 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 14px;
+    color: #cfd8dc;
+}
+
+/* Video Card */
+.video-card {
+    background: #111;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Video */
+#video-stream {
+    width: 720px;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 2px solid #00e676;
+}
+
+/* Footer */
+footer {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #b0bec5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    #video-stream {
+        width: 100%;
+    }
+}

@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  distance-detection:
+    build: .
+    container_name: distance_detection_app
+    ports:
+      - "5000:5000"
+    devices:
+      - /dev/video0:/dev/video0  # Map webcam device
+    environment:
+      - DEVICE=cpu  # Change to 'cuda' if GPU available
+    volumes:
+      - ./models:/app/models  # Persist model weights
+      - ./logs:/app/logs      # Persist logs
+    restart: unless-stopped
+    networks:
+      - detection_network
+
+  # Optional: GPU version (requires nvidia-docker)
+  # distance-detection-gpu:
+  #   build: .
+  #   container_name: distance_detection_gpu
+  #   runtime: nvidia
+  #   ports:
+  #     - "5000:5000"
+  #   devices:
+  #     - /dev/video0:/dev/video0
+  #   environment:
+  #     - DEVICE=cuda
+  #     - NVIDIA_VISIBLE_DEVICES=all
+  #   volumes:
+  #     - ./models:/app/models
+  #   restart: unless-stopped
+  #   networks:
+  #     - detection_network
+
+networks:
+  detection_network:
+    driver: bridge
